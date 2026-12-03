@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const review =
-  "One star. My human stole my sunbeam for a desk and typed through my naps. I sat on his keyboard. Justice.";
+  "One star. My human stole my sunbeam for a desk and typed through my naps. I sat on his keyboard mid-call. Justice.";
 
 const outPath = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 mkdirSync(dirname(outPath), { recursive: true });
